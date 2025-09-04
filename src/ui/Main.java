@@ -23,7 +23,6 @@ public class Main {
         in = scanner.nextLine();
         int nPokemones = Integer.parseInt(in);
 
-        System.out.print("ingrese el nombre del pokemon: ");
         String pokemonName = scanner.nextLine();
 
         controller = new Controller(nPokemones, pokemonName);
@@ -38,7 +37,7 @@ public class Main {
             System.out.println("3. hielo");
             System.out.println("4. hierro");
             System.out.println("5. fuego");
-            System.out.print("Enter type number (1-5): ");
+            System.out.print("escriba un numero (1-5): ");
             in = scanner.nextLine();
             int typeChoice = Integer.parseInt(in);
             
@@ -63,7 +62,7 @@ public class Main {
         // Now you can use the controller to interact with the model
         System.out.println("Pokemon Group: " + controller.getPokemon().getName());
         for (int i = 0; i < controller.getPersons().length; i++) {
-            System.out.println("Pokemon: " + controller.getPerson(i).getName() + ", Type: " + controller.getPerson(i).getPokemonType());
+            System.out.println("Pokemon: " + controller.getPerson(i).getName() + ", Type: " + controller.getPerson(i).getPokemonType() + ", Ability: " + controller.getPerson(i).getAbility());
         }
 
         scanner.close();
